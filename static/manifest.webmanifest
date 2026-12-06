@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Manhwa Reader FR",
+  "short_name": "Manhwa FR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100e14",
+  "theme_color": "#17131d",
+  "description": "Lis tes chapitres de manhwa en français.",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
