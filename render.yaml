@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: manhwa-reader-fr
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: MAX_IMAGES
+        value: "40"
+      - key: LIBRETRANSLATE_URL
+        value: https://libretranslate.com
